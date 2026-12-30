@@ -6,6 +6,9 @@ const starterTasks = [
   { id: 3, title: "Practice React components", subject: "Web Dev", due: "Friday", done: false }
 ];
 
+
+
+
 const starterAttendance = [
   { id: 1, subject: "Data Structures", attended: 22, total: 25 },
   { id: 2, subject: "Web Development", attended: 24, total: 26 },
