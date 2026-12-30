@@ -12,9 +12,6 @@ A React + Vite student productivity dashboard.
 - Dark mode
 - Responsive UI
 
-
-
-
 ## Run
 ```bash
 npm install
