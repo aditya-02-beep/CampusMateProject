@@ -1,10 +1,5 @@
 # CampusMate
-
 A React + Vite student productivity dashboard.
-
-
-
-
 ## Features
 - Dashboard
 - Task manager
